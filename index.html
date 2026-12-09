@@ -56,8 +56,8 @@ function esc(x){return String(x).replace(/[&<>"]/g,function(m){return{"&":"&amp;
 function card(i){
 var meta=i.s+(i.size?" · taglia "+i.size:"");
 return '<article class="item"><div class="sw" style="background:'+i.c+'">'+(IMG[i.id]?'<img src="'+IMG[i.id]+'" alt="'+esc(i.t)+'" loading="lazy">':i.e)+'</div><div><h3>'+esc(i.t)+'</h3><p class="meta">'+esc(meta)+'</p>'+(i.n?'<p class="note">'+esc(i.n)+'</p>':'')+(i.id==="agenda"
- ? '<a class="go" href="'+i.u+'" target="_blank" rel="noopener noreferrer">Agenda 1</a>'
-   +(i.u2?'<a class="go" href="'+i.u2+'" target="_blank" rel="noopener noreferrer" style="margin-left:8px">Agenda 2</a>':'')
+ ? '<a class="go" href="'+i.u+'" target="_blank" rel="noopener noreferrer">Stile 1</a>'
+   +(i.u2?'<a class="go" href="'+i.u2+'" target="_blank" rel="noopener noreferrer" style="margin-left:8px">Stile 2</a>':'')
  :i.u?'<a class="go" href="'+i.u+'" target="_blank" rel="noopener noreferrer">Vedi il prodotto</a>':'')+'</div></article>';
 }
 document.getElementById("list").innerHTML=items.map(card).join("");
